@@ -1,0 +1,89 @@
+*,
+*::before,
+*::after{
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-image:url('https://wallpapers.com/images/featured/cool-white-background-ingbh7qw7if21dkn.jpg');
+    background-size:cover;
+    background-repeat:no-repeat;
+    margin:0;
+    display:flex;
+    justify-content:center;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    border:3px solid black;
+    background:white;
+}
+
+nav{
+    background:darkslategrey;
+    color:black;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.intro{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:40px;
+    padding:60px;
+}
+
+.intro img{
+    width:250px;
+    border-radius:10px;
+}
+
+.about{
+    padding:40px 80px;
+}
+
+.about-content{
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+.about-content img{
+    width:300px;
+    height:500px;
+    border-radius:10px;
+}
+
+.button{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:darkslategray;
+    color:black;
+    border:2px solid black;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:6px;
+}
+
+.button:hover{
+    background:black;
+    color:white;
+}
